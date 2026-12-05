@@ -1,0 +1,264 @@
+[
+ {
+  "id": "S04",
+  "lines": [
+   "V1",
+   "V2"
+  ],
+  "file": "takes/audio/S04.wav",
+  "film_start": 33.08,
+  "film_end": 42.4,
+  "duration": 10,
+  "clip_len": 10.0,
+  "line_onsets_in_clip": [
+   0.7,
+   5.38
+  ],
+  "line_texts": [
+   "[V1]",
+   "[V2]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 9.96,
+  "words_end_in_clip": 9.0
+ },
+ {
+  "id": "S05",
+  "lines": [
+   "V3",
+   "V4"
+  ],
+  "file": "takes/audio/S05.wav",
+  "film_start": 42.4,
+  "film_end": 51.82,
+  "duration": 10,
+  "clip_len": 10.0,
+  "line_onsets_in_clip": [
+   0.7,
+   4.32
+  ],
+  "line_texts": [
+   "[V3]",
+   "[V4]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 10.0,
+  "words_end_in_clip": 8.2
+ },
+ {
+  "id": "S06",
+  "lines": [
+   "V5",
+   "V6"
+  ],
+  "file": "takes/audio/S06.wav",
+  "film_start": 51.82,
+  "film_end": 60.32,
+  "duration": 9,
+  "clip_len": 9.0,
+  "line_onsets_in_clip": [
+   0.7,
+   4.7
+  ],
+  "line_texts": [
+   "[V5]",
+   "[V6]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 9.0,
+  "words_end_in_clip": 9.0
+ },
+ {
+  "id": "S07",
+  "lines": [
+   "V7",
+   "V8",
+   "V9"
+  ],
+  "file": "takes/audio/S07.wav",
+  "film_start": 60.32,
+  "film_end": 74.14,
+  "duration": 14,
+  "clip_len": 14.0,
+  "line_onsets_in_clip": [
+   0.7,
+   5.18,
+   11.32
+  ],
+  "line_texts": [
+   "[V7]",
+   "[V8]",
+   "[V9]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 14.0,
+  "words_end_in_clip": 13.88
+ },
+ {
+  "id": "S08",
+  "lines": [
+   "L1"
+  ],
+  "file": "takes/audio/S08.wav",
+  "film_start": 74.14,
+  "film_end": 76.86,
+  "duration": 4,
+  "clip_len": 4.0,
+  "line_onsets_in_clip": [
+   0.7
+  ],
+  "line_texts": [
+   "[L1]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 3.36,
+  "words_end_in_clip": 2.48
+ },
+ {
+  "id": "S09",
+  "lines": [
+   "L2"
+  ],
+  "file": "takes/audio/S09.wav",
+  "film_start": 76.86,
+  "film_end": 78.86,
+  "duration": 4,
+  "clip_len": 4.0,
+  "line_onsets_in_clip": [
+   0.7
+  ],
+  "line_texts": [
+   "[L2]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 2.64,
+  "words_end_in_clip": 2.38
+ },
+ {
+  "id": "S10",
+  "lines": [
+   "L3",
+   "L4"
+  ],
+  "file": "takes/audio/S10.wav",
+  "film_start": 78.86,
+  "film_end": 83.82,
+  "duration": 5,
+  "clip_len": 5.0,
+  "line_onsets_in_clip": [
+   0.7,
+   3.12
+  ],
+  "line_texts": [
+   "[L3]",
+   "[L4]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 5.0,
+  "words_end_in_clip": 4.66
+ },
+ {
+  "id": "S11",
+  "lines": [
+   "L5",
+   "L6"
+  ],
+  "file": "takes/audio/S11.wav",
+  "film_start": 83.82,
+  "film_end": 88.3,
+  "duration": 5,
+  "clip_len": 5.0,
+  "line_onsets_in_clip": [
+   0.7,
+   2.72
+  ],
+  "line_texts": [
+   "[L5]",
+   "[L6]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 5.0,
+  "words_end_in_clip": 5.0
+ },
+ {
+  "id": "S12",
+  "lines": [
+   "L7",
+   "L8"
+  ],
+  "file": "takes/audio/S12.wav",
+  "film_start": 88.3,
+  "film_end": 92.96,
+  "duration": 5,
+  "clip_len": 5.0,
+  "line_onsets_in_clip": [
+   0.7,
+   3.04
+  ],
+  "line_texts": [
+   "[L7]",
+   "[L8]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 5.0,
+  "words_end_in_clip": 4.86
+ },
+ {
+  "id": "S13",
+  "lines": [
+   "B1",
+   "B2",
+   "B3",
+   "B4"
+  ],
+  "file": "takes/audio/S13.wav",
+  "film_start": 92.96,
+  "film_end": 102.48,
+  "duration": 10,
+  "clip_len": 10.0,
+  "line_onsets_in_clip": [
+   0.7,
+   3.28,
+   5.2,
+   7.5
+  ],
+  "line_texts": [
+   "[B1]",
+   "[B2]",
+   "[B3]",
+   "[B4]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 10.0,
+  "words_end_in_clip": 8.98
+ },
+ {
+  "id": "S14",
+  "lines": [
+   "B5",
+   "B6",
+   "B7",
+   "B8"
+  ],
+  "file": "takes/audio/S14.wav",
+  "film_start": 102.48,
+  "film_end": 111.64,
+  "duration": 10,
+  "clip_len": 10.0,
+  "line_onsets_in_clip": [
+   0.7,
+   2.72,
+   5.2,
+   7.54
+  ],
+  "line_texts": [
+   "[B5]",
+   "[B6]",
+   "[B7]",
+   "[B8]"
+  ],
+  "keep_from": 0.64,
+  "keep_to": 10,
+  "words_end_in_clip": 9.52
+ }
+]

@@ -1,0 +1,32 @@
+# song, stems, generated media, photos: never commit
+audio/
+stems/
+takes/
+fotos/
+fotos-*/
+bogen/
+claudia-kit/
+models/
+*.mp3
+*.wav
+*.mp4
+*.task
+*.onnx
+*.jpg
+*.png
+
+# keys and scraped session data
+.env
+*.env
+cookies.txt
+identity.json
+identity.json.bak
+lyrics.txt
+segments.txt
+/words.json
+
+# python
+.venv/
+.venv-*/
+__pycache__/
+*.pyc

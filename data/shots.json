@@ -1,0 +1,770 @@
+[
+ {
+  "id": "S00",
+  "start": 0.0,
+  "end": 4.0,
+  "duration": 4,
+  "section": "intro",
+  "lyric": "",
+  "world": "The flat, night (no person)",
+  "look": "none",
+  "action": "Empty room. The blinds move a little in a draught; the lamp filament flickers once. No person enters frame.",
+  "camera": "Static, 35mm lens, seated eye height, telephone in the right third, hallway dark in the foreground.",
+  "audio_ref": null,
+  "prompt": "Audio: no reference audio; the take is silent, no music, no voices.\nGoal: Establish the empty flat and its light before anyone enters.\nReferences: No reference images: the room is built from this text alone.\nIdentity: No person in frame at any point.\nWorld: A first-floor flat living room at night: a worn two-seat sofa, a side table with a black rotary telephone, a glass ashtray, a floor lamp with a parchment shade, venetian blinds half closed onto a street of sodium lamps.\nTimeline:\n0s — The blinds shift a few millimetres in a draught.\n2s — The lamp filament flickers once and settles.\nCamera: Static, 35mm lens, seated eye height, the telephone in the right third, the hallway dark in the foreground.\nRequirements: no person; no audio; no on-screen text or lettering anywhere in frame; film grain and halation around the lamp.",
+  "type": "title",
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "The blinds shift a few millimetres in a draught."
+   },
+   {
+    "t": 2,
+    "words": "",
+    "action": "The lamp filament flickers once and settles."
+   }
+  ]
+ },
+ {
+  "id": "S01",
+  "start": 4.0,
+  "end": 14.0,
+  "duration": 10,
+  "section": "intro",
+  "lyric": "",
+  "world": "The flat, night (NARRATOR)",
+  "look": "NARRATOR",
+  "action": "He walks in from the hallway with a tumbler of water, sets it beside the telephone, sits on the sofa and looks at the telephone without picking it up.",
+  "camera": "Static wide from the hallway doorway, 35mm, standing height; he crosses right to left and sits in the right third.",
+  "audio_ref": null,
+  "prompt": "Audio: no reference audio; the take is silent, no music, no voices.\nGoal: Put him in the room before the call comes.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_NARRATOR}}.\nWorld: A first-floor flat living room at night: a worn two-seat sofa, a side table with a black rotary telephone, a glass ashtray, a floor lamp with a parchment shade, venetian blinds half closed onto a street of sodium lamps.\nTimeline:\n0s — He walks in from the hallway on the right with a tumbler of water.\n2s — He sets the tumbler on the side table beside the telephone.\n4s — He sits down on the sofa and rests both hands on his knees.\n6s — He looks at the telephone and leaves it on the cradle.\nCamera: Static wide from the hallway doorway, 35mm, standing height; he crosses from right to left and sits in the right third.\nRequirements: his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no speech, no singing; no second person.",
+  "type": null,
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He walks in from the hallway on the right with a tumbler of water."
+   },
+   {
+    "t": 2,
+    "words": "",
+    "action": "He sets the tumbler on the side table beside the telephone."
+   },
+   {
+    "t": 4,
+    "words": "",
+    "action": "He sits down on the sofa and rests both hands on his knees."
+   },
+   {
+    "t": 6,
+    "words": "",
+    "action": "He looks at the telephone and leaves it on the cradle."
+   }
+  ]
+ },
+ {
+  "id": "S02",
+  "start": 14.0,
+  "end": 24.0,
+  "duration": 10,
+  "section": "intro",
+  "lyric": "",
+  "world": "The flat, night (NARRATOR)",
+  "look": "NARRATOR",
+  "action": "His right hand lifts the receiver off the cradle and holds it to his ear; he sits back and listens, the cord straightening.",
+  "camera": "Medium close-up, 50mm, static, framed from the shirt collar to the top of the head, telephone in the lower left of frame.",
+  "audio_ref": null,
+  "prompt": "Audio: no reference audio; the take is silent, no music, no voices.\nGoal: The call starts here: he lifts the receiver and listens.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_NARRATOR}}.\nWorld: A first-floor flat living room at night: a worn two-seat sofa, a side table with a black rotary telephone, a glass ashtray, a floor lamp with a parchment shade, venetian blinds half closed onto a street of sodium lamps.\nTimeline:\n0s — He sits on the sofa with the receiver on the cradle.\n2s — His right hand lifts the receiver off the cradle.\n4s — He holds it to his ear and sits back against the cushion.\n6s — The coiled cord straightens and swings; his left hand stays flat on the table.\nCamera: Medium close-up, 50mm, static, framed from the shirt collar to the top of the head, the black telephone in the lower left of frame.\nRequirements: his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no speech, no singing; no second person.",
+  "type": null,
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He sits on the sofa with the receiver on the cradle."
+   },
+   {
+    "t": 2,
+    "words": "",
+    "action": "His right hand lifts the receiver off the cradle."
+   },
+   {
+    "t": 4,
+    "words": "",
+    "action": "He holds it to his ear and sits back against the cushion."
+   },
+   {
+    "t": 6,
+    "words": "",
+    "action": "The coiled cord straightens and swings; his left hand stays flat on the table."
+   }
+  ]
+ },
+ {
+  "id": "S03",
+  "start": 24.0,
+  "end": 33.08,
+  "duration": 10,
+  "section": "intro",
+  "lyric": "",
+  "world": "The flat, night (NARRATOR)",
+  "look": "NARRATOR",
+  "action": "He stands up with the receiver at his ear, walks to the window and looks down at the street; at the end he turns his head back toward the room.",
+  "camera": "Wide, slow dolly right, 35mm, starting on the sofa and settling on him at the window.",
+  "audio_ref": null,
+  "prompt": "Audio: no reference audio; the take is silent, no music, no voices.\nGoal: Carry him to the window, where the voice finds him.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_NARRATOR}}.\nWorld: A first-floor flat living room at night: a worn two-seat sofa, a side table with a black rotary telephone, a glass ashtray, a floor lamp with a parchment shade, venetian blinds half closed onto a street of sodium lamps.\nTimeline:\n0s — He stands up with the receiver at his ear.\n2s — He walks to the window.\n5s — He pulls one blind slat down with two fingers and looks at the street below.\n8s — He turns his head back toward the room over his shoulder.\nCamera: Wide, slow dolly to the right, 35mm, starting on the sofa and settling on him at the window in the left third.\nRequirements: his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no speech, no singing; no second person.",
+  "type": null,
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He stands up with the receiver at his ear."
+   },
+   {
+    "t": 2,
+    "words": "",
+    "action": "He walks to the window."
+   },
+   {
+    "t": 5,
+    "words": "",
+    "action": "He pulls one blind slat down with two fingers and looks at the street below."
+   },
+   {
+    "t": 8,
+    "words": "",
+    "action": "He turns his head back toward the room over his shoulder."
+   }
+  ]
+ },
+ {
+  "id": "S04",
+  "start": 33.08,
+  "end": 42.4,
+  "duration": 10,
+  "section": "verse1",
+  "lyric": "[V1] / [V2]",
+  "world": "The flat, night (NARRATOR)",
+  "look": "NARRATOR",
+  "action": "He stands at the window with the receiver at his ear, then turns away and lowers himself onto the arm of the sofa, one elbow on his knee.",
+  "camera": "Medium, static, 40mm, from the far side of the room, the window behind him.",
+  "audio_ref": {
+   "file": "takes/audio/S04.wav",
+   "start": 33.08,
+   "end": 42.4,
+   "lines": [
+    {
+     "id": "V1",
+     "text": "[V1]",
+     "clip_onset": 0.7
+    },
+    {
+     "id": "V2",
+     "text": "[V2]",
+     "clip_onset": 5.38
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: He hears the first two lines and comes back into the room.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_NARRATOR}}.\nWorld: A first-floor flat living room at night: a worn two-seat sofa, a side table with a black rotary telephone, a glass ashtray, a floor lamp with a parchment shade, venetian blinds half closed onto a street of sodium lamps.\nTimeline:\n0s — He stands at the window with the receiver at his ear.\n1s — \"[V1]\"[lyric]\"[V2]\" — He lowers himself onto the arm of the sofa, one elbow on his knee.\n9s — He finishes the line, closes his mouth and holds the look.\nCamera: Medium, static, 40mm, from the far side of the room, the window and blinds behind him, the sofa arm in the foreground.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": "lyric",
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He stands at the window with the receiver at his ear."
+   },
+   {
+    "t": 1,
+    "words": "[V1]",
+    "action": "He turns away from the window and walks to the sofa."
+   },
+   {
+    "t": 5,
+    "words": "[V2]",
+    "action": "He lowers himself onto the arm of the sofa, one elbow on his knee."
+   },
+   {
+    "t": 9,
+    "words": "",
+    "action": "He finishes the line, closes his mouth and holds the look."
+   }
+  ],
+  "lines": [
+   "V1",
+   "V2"
+  ]
+ },
+ {
+  "id": "S05",
+  "start": 42.4,
+  "end": 51.82,
+  "duration": 10,
+  "section": "verse1",
+  "lyric": "[V3] / [V4]",
+  "world": "The flat, night (NARRATOR)",
+  "look": "NARRATOR",
+  "action": "He sits down fully, leans back, holds the receiver out at arm's length and looks at it, then brings it back to his ear and looks up at the ceiling.",
+  "camera": "Static medium close, 65mm, side-on, his profile against the blinds.",
+  "audio_ref": {
+   "file": "takes/audio/S05.wav",
+   "start": 42.4,
+   "end": 51.82,
+   "lines": [
+    {
+     "id": "V3",
+     "text": "[V3]",
+     "clip_onset": 0.7
+    },
+    {
+     "id": "V4",
+     "text": "[V4]",
+     "clip_onset": 4.32
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: He sits with the line and holds the receiver away from his ear.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_NARRATOR}}.\nWorld: A first-floor flat living room at night: a worn two-seat sofa, a side table with a black rotary telephone, a glass ashtray, a floor lamp with a parchment shade, venetian blinds half closed onto a street of sodium lamps.\nTimeline:\n0s — He sits on the arm of the sofa with the receiver at his ear.\n1s — \"[V3]\"[lyric]\"[V4]\" — He holds the receiver out at arm's length and looks at it, then brings it back to his ear.\n9s — He finishes the line, closes his mouth and holds the look.\nCamera: Static medium close, 65mm, side-on, his profile against the bright blinds, the receiver between his hand and the lens.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": "lyric",
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He sits on the arm of the sofa with the receiver at his ear."
+   },
+   {
+    "t": 1,
+    "words": "[V3]",
+    "action": "He sits down fully on the sofa and leans back."
+   },
+   {
+    "t": 4,
+    "words": "[V4]",
+    "action": "He holds the receiver out at arm's length and looks at it, then brings it back to his ear."
+   },
+   {
+    "t": 9,
+    "words": "",
+    "action": "He finishes the line, closes his mouth and holds the look."
+   }
+  ],
+  "lines": [
+   "V3",
+   "V4"
+  ]
+ },
+ {
+  "id": "S06",
+  "start": 51.82,
+  "end": 60.32,
+  "duration": 9,
+  "section": "verse1",
+  "lyric": "[V5] / [V6]",
+  "world": "The flat, night (NARRATOR)",
+  "look": "NARRATOR",
+  "action": "He stands and walks to the kitchenette with the cord stretching behind him, opens a cupboard, stands looking into it and closes it without taking anything out.",
+  "camera": "Wide, static, from the living room into the kitchenette, doorway framing him.",
+  "audio_ref": {
+   "file": "takes/audio/S06.wav",
+   "start": 51.82,
+   "end": 60.32,
+   "lines": [
+    {
+     "id": "V5",
+     "text": "[V5]",
+     "clip_onset": 0.7
+    },
+    {
+     "id": "V6",
+     "text": "[V6]",
+     "clip_onset": 4.7
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: He takes the call into the kitchen and looks into a cupboard.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_NARRATOR}}.\nWorld: A small kitchenette at the back of the flat: a formica counter, one cupboard above it with a door that hangs slightly, a kettle, a net curtain, the sofa in the foreground of the same shot.\nTimeline:\n0s — He sits on the sofa with the receiver at his ear.\n1s — \"[V5]\"[lyric]\"[V6]\" — He opens the cupboard door and stands looking into it, the receiver down by his side.\nCamera: Wide, static, 28mm, from the living room through the kitchen doorway; he is framed by the door, the cupboard above him.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": "lyric",
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He sits on the sofa with the receiver at his ear."
+   },
+   {
+    "t": 1,
+    "words": "[V5]",
+    "action": "He stands and walks toward the kitchenette, the cord stretching behind him."
+   },
+   {
+    "t": 5,
+    "words": "[V6]",
+    "action": "He opens the cupboard door and stands looking into it, the receiver down by his side."
+   }
+  ],
+  "lines": [
+   "V5",
+   "V6"
+  ]
+ },
+ {
+  "id": "S07",
+  "start": 60.32,
+  "end": 74.14,
+  "duration": 14,
+  "section": "verse1",
+  "lyric": "[V7] / [V4] / [V9]",
+  "world": "The flat, night (NARRATOR)",
+  "look": "NARRATOR",
+  "action": "He walks back in, drinks the tumbler empty, sets it down, stands with his hand on the table, then turns his head and looks straight into the lens and holds it.",
+  "camera": "Static wide 35mm; the frame does not move when he turns to the lens.",
+  "audio_ref": {
+   "file": "takes/audio/S07.wav",
+   "start": 60.32,
+   "end": 74.14,
+   "lines": [
+    {
+     "id": "V7",
+     "text": "[V7]",
+     "clip_onset": 0.7
+    },
+    {
+     "id": "V8",
+     "text": "[V4]",
+     "clip_onset": 5.18
+    },
+    {
+     "id": "V9",
+     "text": "[V9]",
+     "clip_onset": 11.32
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: He ends the call at the lens: the tag lands on her, unseen.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_NARRATOR}}.\nWorld: A first-floor flat living room at night: a worn two-seat sofa, a side table with a black rotary telephone, a glass ashtray, a floor lamp with a parchment shade, venetian blinds half closed onto a street of sodium lamps.\nTimeline:\n0s — He stands at the kitchenette door with the receiver in his hand.\n1s — \"[V7]\"[lyric]\"[V4]\"[lyric]\"[V9]\" — He turns his head and looks straight into the lens, still singing the line.\nCamera: Static wide, 35mm, from the far corner of the room at chest height; the frame does not move when he turns to the lens.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": "tag",
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He stands at the kitchenette door with the receiver in his hand."
+   },
+   {
+    "t": 1,
+    "words": "[V7]",
+    "action": "He walks back into the living room and picks the tumbler up from the side table."
+   },
+   {
+    "t": 5,
+    "words": "[V4]",
+    "action": "He drinks it empty and sets it down, his hand flat on the table."
+   },
+   {
+    "t": 11,
+    "words": "[V9]",
+    "action": "He turns his head and looks straight into the lens, still singing the line."
+   }
+  ],
+  "lines": [
+   "V7",
+   "V8",
+   "V9"
+  ]
+ },
+ {
+  "id": "S08",
+  "start": 74.14,
+  "end": 76.86,
+  "duration": 4,
+  "section": "chorus1",
+  "lyric": "[L1]",
+  "world": "Function-room corridor, night (JACK)",
+  "look": "JACK",
+  "action": "He lifts a coat from a brass hook, puts it on over the suit in one movement and steps toward the fire door propped open with a brick.",
+  "camera": "Static long lens 85mm down the corridor, compressed perspective, the fire door small at the end.",
+  "audio_ref": {
+   "file": "takes/audio/S08.wav",
+   "start": 74.14,
+   "end": 76.86,
+   "lines": [
+    {
+     "id": "L1",
+     "text": "[L1]",
+     "clip_onset": 0.7
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: The first of the five: Jack leaves by the back door.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_JACK}}.\nWorld: The back corridor of a rented function room: coats on brass hooks, a fire door propped open with a brick, wet asphalt and a sodium lamp beyond it, streamers on the lino, a noticeboard with blank paper on it.\nTimeline:\n0s — He walks into the corridor from the right and lifts a dark overcoat off a hook.\n1s — \"[L1]\" — He swings the coat on over his suit and walks toward the fire door.\n3s — He finishes the line, closes his mouth and holds the look.\nCamera: Static, 85mm long lens down the corridor, compressed, the fire door small at the end of the frame.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": "name:JACK",
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He walks into the corridor from the right and lifts a dark overcoat off a hook."
+   },
+   {
+    "t": 1,
+    "words": "[L1]",
+    "action": "He swings the coat on over his suit and walks toward the fire door."
+   },
+   {
+    "t": 3,
+    "words": "",
+    "action": "He finishes the line, closes his mouth and holds the look."
+   }
+  ],
+  "lines": [
+   "L1"
+  ]
+ },
+ {
+  "id": "S09",
+  "start": 76.86,
+  "end": 78.86,
+  "duration": 4,
+  "section": "chorus1",
+  "lyric": "[L2]",
+  "world": "24-hour launderette, night (STAN)",
+  "look": "STAN",
+  "action": "He leans over a formica folding table and writes on the back of a laundry ticket with a stub of pencil, underlining something twice.",
+  "camera": "Side-on medium, 50mm, static, fluorescent tubes overhead, the writing hand in the lower third.",
+  "audio_ref": {
+   "file": "takes/audio/S09.wav",
+   "start": 76.86,
+   "end": 78.86,
+   "lines": [
+    {
+     "id": "L2",
+     "text": "[L2]",
+     "clip_onset": 0.7
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: Stan writes the plan the lyric names.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_STAN}}.\nWorld: A 24-hour launderette: two rows of front-loading machines turning behind him, a formica folding table, a plastic chair, fluorescent tubes on the ceiling.\nTimeline:\n0s — He stands at the folding table with a pencil in his hand.\n1s — \"[L2]\" — He leans over the table and writes on the back of a plain laundry ticket, then underlines something twice.\n3s — He finishes the line, closes his mouth and holds the look.\nCamera: Side-on medium, 50mm, static, at table height, his writing hand in the lower third, the turning machines behind him.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": "name:STAN",
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He stands at the folding table with a pencil in his hand."
+   },
+   {
+    "t": 1,
+    "words": "[L2]",
+    "action": "He leans over the table and writes on the back of a plain laundry ticket, then underlines something twice."
+   },
+   {
+    "t": 3,
+    "words": "",
+    "action": "He finishes the line, closes his mouth and holds the look."
+   }
+  ],
+  "lines": [
+   "L2"
+  ]
+ },
+ {
+  "id": "S10",
+  "start": 78.86,
+  "end": 83.82,
+  "duration": 5,
+  "section": "chorus1",
+  "lyric": "[L3] / [L4]",
+  "world": "Empty ballroom, night (ROY)",
+  "look": "ROY",
+  "action": "He walks toward the lens across the parquet and stops a metre short, hands at his sides, jacket open.",
+  "camera": "Low angle, 35mm, tracking backward in front of him at his walking pace; the mirror wall on the left doubles him.",
+  "audio_ref": {
+   "file": "takes/audio/S10.wav",
+   "start": 78.86,
+   "end": 83.82,
+   "lines": [
+    {
+     "id": "L3",
+     "text": "[L3]",
+     "clip_onset": 0.7
+    },
+    {
+     "id": "L4",
+     "text": "[L4]",
+     "clip_onset": 3.12
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: Roy crosses the ballroom and stops at the lens.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_ROY}}.\nWorld: An empty 1970s ballroom: parquet floor worn in the middle, a wall of mirrors, stacked banquet chairs, a chandelier switched off, one work lamp on a stand.\nTimeline:\n0s — He walks toward the lens across the parquet, jacket open.\n1s — \"[L3]\"[lyric]\"[L4]\" — He stops a metre short of the lens and does not reach out.\nCamera: Low angle at hip height, 35mm, tracking backward in front of him at his walking pace, the mirror wall on the left.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": "name:ROY",
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He walks toward the lens across the parquet, jacket open."
+   },
+   {
+    "t": 1,
+    "words": "[L3]",
+    "action": "He keeps walking, arms loose at his sides."
+   },
+   {
+    "t": 3,
+    "words": "[L4]",
+    "action": "He stops a metre short of the lens and does not reach out."
+   }
+  ],
+  "lines": [
+   "L3",
+   "L4"
+  ]
+ },
+ {
+  "id": "S11",
+  "start": 83.82,
+  "end": 88.3,
+  "duration": 5,
+  "section": "chorus1",
+  "lyric": "[L5] / [L6]",
+  "world": "Night bus, empty (GUS)",
+  "look": "GUS",
+  "action": "He stands in the aisle holding the ceiling rail, sways with the bus, then sits down on the window seat and looks out at the rain.",
+  "camera": "From the front of the bus looking back down the aisle, 28mm, static, the ceiling strip light at the top of frame.",
+  "audio_ref": {
+   "file": "takes/audio/S11.wav",
+   "start": 83.82,
+   "end": 88.3,
+   "lines": [
+    {
+     "id": "L5",
+     "text": "[L5]",
+     "clip_onset": 0.7
+    },
+    {
+     "id": "L6",
+     "text": "[L6]",
+     "clip_onset": 2.72
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: Gus takes a seat on the night bus.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_GUS}}.\nWorld: The inside of a moving city bus at night, empty: blue patterned seats, a lit strip along the ceiling, a yellow grab rail, rain on the windows.\nTimeline:\n0s — He stands in the aisle holding the ceiling rail with his right hand.\n1s — \"[L5]\"[lyric]\"[L6]\" — He sits down on the window seat and looks out at the rain.\nCamera: From the front of the bus looking back down the aisle, 28mm, static, the ceiling strip light flaring at the top of frame.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": "name:GUS",
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He stands in the aisle holding the ceiling rail with his right hand."
+   },
+   {
+    "t": 1,
+    "words": "[L5]",
+    "action": "He sways with the bus and looks down the aisle."
+   },
+   {
+    "t": 3,
+    "words": "[L6]",
+    "action": "He sits down on the window seat and looks out at the rain."
+   }
+  ],
+  "lines": [
+   "L5",
+   "L6"
+  ]
+ },
+ {
+  "id": "S12",
+  "start": 88.3,
+  "end": 92.96,
+  "duration": 5,
+  "section": "chorus1",
+  "lyric": "[L7] / [L8]",
+  "world": "Stairwell, night (LEE)",
+  "look": "LEE",
+  "action": "He crouches at a door on the landing, slides a key through the brass letter slot, and stays crouched with his fingers still on the flap.",
+  "camera": "Static, from the landing above, 50mm, looking down at him; one bulb on the tiles.",
+  "audio_ref": {
+   "file": "takes/audio/S12.wav",
+   "start": 88.3,
+   "end": 92.96,
+   "lines": [
+    {
+     "id": "L7",
+     "text": "[L7]",
+     "clip_onset": 0.7
+    },
+    {
+     "id": "L8",
+     "text": "[L8]",
+     "clip_onset": 3.04
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: Lee leaves the key and nothing else.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_LEE}}.\nWorld: A narrow apartment stairwell: terracotta tiles, a painted handrail, one bare bulb per landing, a dark green door with a brass letter slot.\nTimeline:\n0s — He crouches at the green door with a key in his right hand.\n1s — \"[L7]\"[lyric]\"[L8]\" — He takes his hand off the flap and looks at the door.\nCamera: Static, 50mm, from the landing above looking down at him, the green door filling the left of frame, the stairs going down behind.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": "name:LEE",
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He crouches at the green door with a key in his right hand."
+   },
+   {
+    "t": 1,
+    "words": "[L7]",
+    "action": "He pushes the key through the brass letter slot."
+   },
+   {
+    "t": 3,
+    "words": "[L8]",
+    "action": "He takes his hand off the flap and looks at the door."
+   }
+  ],
+  "lines": [
+   "L7",
+   "L8"
+  ]
+ },
+ {
+  "id": "S13",
+  "start": 92.96,
+  "end": 102.48,
+  "duration": 10,
+  "section": "chorus1",
+  "lyric": "[B1] / [L2] / [L3] / [B4]",
+  "world": "Alley behind the function room, rain (JACK)",
+  "look": "JACK",
+  "action": "He pulls the fire door shut behind him, stands in the rain and turns his face up to a lit window, then walks away toward the street.",
+  "camera": "Static wide, 35mm, rain falling between the lens and him, the lit window upper left.",
+  "audio_ref": {
+   "file": "takes/audio/S13.wav",
+   "start": 92.96,
+   "end": 102.48,
+   "lines": [
+    {
+     "id": "B1",
+     "text": "[B1]",
+     "clip_onset": 0.7
+    },
+    {
+     "id": "B2",
+     "text": "[L2]",
+     "clip_onset": 3.28
+    },
+    {
+     "id": "B3",
+     "text": "[L3]",
+     "clip_onset": 5.2
+    },
+    {
+     "id": "B4",
+     "text": "[B4]",
+     "clip_onset": 7.5
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: Jack is outside in the rain with the party still going on above him.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_JACK}}.\nWorld: The alley behind the function room at night: wet asphalt, a brick wall, a fire escape, one lit window two floors up, steady rain.\nTimeline:\n0s — He comes out through the fire door and pulls it shut behind him with both hands.\n1s — \"[B1]\"[lyric]\"[L2]\"[lyric]\"[L3]\"[lyric]\"[B4]\" — He walks away from the door and out of the light.\n9s — He finishes the line, closes his mouth and holds the look.\nCamera: Static wide, 35mm, at chest height, rain falling through the frame between the lens and him, the lit window upper left.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": null,
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He comes out through the fire door and pulls it shut behind him with both hands."
+   },
+   {
+    "t": 1,
+    "words": "[B1]",
+    "action": "He turns his face up to the lit window."
+   },
+   {
+    "t": 3,
+    "words": "[L2]",
+    "action": "Water runs off his hair and chin."
+   },
+   {
+    "t": 5,
+    "words": "[L3]",
+    "action": "He looks down the alley toward the street."
+   },
+   {
+    "t": 8,
+    "words": "[B4]",
+    "action": "He walks away from the door and out of the light."
+   },
+   {
+    "t": 9,
+    "words": "",
+    "action": "He finishes the line, closes his mouth and holds the look."
+   }
+  ],
+  "lines": [
+   "B1",
+   "B2",
+   "B3",
+   "B4"
+  ]
+ },
+ {
+  "id": "S14",
+  "start": 102.48,
+  "end": 111.64,
+  "duration": 10,
+  "section": "chorus1",
+  "lyric": "[L5] / [L6] / [L7] / [L8]",
+  "world": "Night bus, moving (GUS)",
+  "look": "GUS",
+  "action": "He sits by the window, the street passing behind him; he wipes the condensation off the glass with his sleeve and looks at his own reflection.",
+  "camera": "Static, 65mm, from the seat across the aisle; rain on the glass, sodium light passing over his face.",
+  "audio_ref": {
+   "file": "takes/audio/S14.wav",
+   "start": 102.48,
+   "end": 111.64,
+   "lines": [
+    {
+     "id": "B5",
+     "text": "[L5]",
+     "clip_onset": 0.7
+    },
+    {
+     "id": "B6",
+     "text": "[L6]",
+     "clip_onset": 2.72
+    },
+    {
+     "id": "B7",
+     "text": "[L7]",
+     "clip_onset": 5.2
+    },
+    {
+     "id": "B8",
+     "text": "[L8]",
+     "clip_onset": 7.54
+    }
+   ]
+  },
+  "prompt": "Audio: @Audio1 is the soundtrack, copied to the picture; it opens on a beat of silence before the first word; no music, no other voices, nothing else audible.\nGoal: Gus rides the bus and finds his own face in the window.\nReferences: @Image1 is his face-on sheet and fixes his face; @Image2 is his wardrobe plate for this look and fixes the clothes.\nIdentity: {{EMIN_IDENTITY}} wears {{EMIN_WARDROBE_GUS}}.\nWorld: The inside of a moving city bus at night, empty: blue patterned seats, a lit strip along the ceiling, a yellow grab rail, rain on the windows.\nTimeline:\n0s — He sits by the window with the holdall on the seat beside him.\n1s — \"[L5]\"[lyric]\"[L6]\"[lyric]\"[L7]\"[lyric]\"[L8]\" — He watches the glass as the street lamps pass behind him.\nCamera: Static, 65mm, from the seat across the aisle, his head and shoulder in the left third, the window filling the frame behind him.\nRequirements: lip sync to @Audio1 word by word; his identity as in the references; natural anatomy and hands; no on-screen text or lettering anywhere in frame; no second person.",
+  "type": null,
+  "timeline": [
+   {
+    "t": 0,
+    "words": "",
+    "action": "He sits by the window with the holdall on the seat beside him."
+   },
+   {
+    "t": 1,
+    "words": "[L5]",
+    "action": "The street slides past behind his head."
+   },
+   {
+    "t": 3,
+    "words": "[L6]",
+    "action": "He lifts his right sleeve and wipes a patch of condensation off the glass."
+   },
+   {
+    "t": 5,
+    "words": "[L7]",
+    "action": "He looks at his own reflection in the wet patch on the glass."
+   },
+   {
+    "t": 8,
+    "words": "[L8]",
+    "action": "He watches the glass as the street lamps pass behind him."
+   }
+  ],
+  "lines": [
+   "B5",
+   "B6",
+   "B7",
+   "B8"
+  ]
+ }
+]
