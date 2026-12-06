@@ -16,7 +16,7 @@ number below was measured in that run.
 | Takes | 15: 4 silent shots (S00 to S03) and 11 sung takes (S04 to S14) |
 | Model | `MiniMax-H3-Lite`, 480P, 16:9, 4 to 14 s per take, `generate_audio: false` |
 | Generated | 123 s of video, 31 to 155 s wall time per take |
-| Cost | about 0.2 points of the weekly quota per second of video (83 s of takes used 18 points) |
+| Cost | 18 generations, 132 billed seconds, $3.30 at list price: 26 % of one week's Explore quota (`docs/COST.md`) |
 | Lip sync, close-up test | correlation +0.74, lag 0 frames |
 | Lip sync, final takes | +0.22 to +0.48 in the 5 of 11 sung takes that could be measured |
 | Film | hard cuts, the original song from 0 to 111.64 s laid under the picture |
@@ -84,12 +84,14 @@ which lines each take carries, the end of the film). Change those for your song.
 | `scripts/lipsync.py`, `motion.py` | checks: mouth opening against the vocal, motion in silent shots |
 | `scripts/assemble.py` | trim the takes to the song timeline, lay the song under them |
 | `scripts/transcribe.py` | word timestamps, for checking only |
+| `scripts/cost_figures.py` | the cost tables in `docs/COST.md` from the measured seconds and the price list |
 | `scripts/optional/` | two tools that need the canon's own reference sheets |
 | `data/shots.json` | the 15 shots with their prompts (lyrics replaced by ids) |
 | `data/lines.json`, `data/windows.json` | measured line onsets and the take windows |
 | `data/words.json` | word timestamps with the words removed, to show the padding |
 | `data/identity.example.json`, `identity.standin.json` | the identity tokens used, and a stand-in for tests |
 | `docs/CONCEPT.md`, `docs/SHOTLIST.md` | the concept note (German) and the generated shot list |
+| `docs/COST.md` | what every generation cost, the quota log, and cheaper routes |
 
 ### 0. Prerequisites
 
@@ -311,9 +313,10 @@ cap stays visible". The rewrite triggers on the word "golden" in the identity te
    50 px head the landmark model finds no face, and the viewer sees no lip sync either. Keep the
    head large in sung takes, or accept that those takes are atmosphere only.
 9. **The clip length must cover the slot.** Trim with a held last frame as a safety net.
-10. **Video and chat share one weekly quota.** The cost was about 0.2 points per second of video.
-    The 5-hour window in the quota answer stayed at 100 % the whole time; the weekly number is the
-    real budget.
+10. **Video and chat share one weekly quota, and the plan deducts list price.** 132 billed seconds of
+    H3-Lite 480P at $0.025 are $3.30, 26 % of one week's Explore quota; the text turns in the same
+    window took about 8 points more. The 5-hour window stayed at 100 % the whole time; the weekly
+    number is the real budget. See `docs/COST.md`.
 11. **MediaPipe needs its own environment.** It pulls its own OpenCV and GL libraries; a separate
     venv and `LD_LIBRARY_PATH` kept both worlds working.
 12. **Verify edits to regexes by running the script.** A patch tool can silently double a backslash
